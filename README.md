@@ -1,5 +1,7 @@
 # Visuals
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/Yt55FpTN77)
+
 GLSL shaders for Minecraft 1.21.11 visuals: procedural skies, raymarched crystals, liquid interface effects and post-processing.
 
 The collection has 70 shader files and about 7,900 lines of GLSL 330. It is a selection of shader sources, not a playable mod: the Java code that loads the shaders and supplies their uniforms is not included.
@@ -158,6 +160,10 @@ I also used Claude Code to prepare this repository. Claude helped to:
 - review the original project and choose which shaders to publish
 - leave out third-party models and textures that had no clear license
 - organize the files and write this documentation
+
+## Community
+
+News and help are on [Discord](https://discord.gg/Yt55FpTN77).
 
 ## Credits
 
